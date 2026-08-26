@@ -14,6 +14,10 @@ A Chrome extension that lets you translate any selected text on a webpage in one
 - 🔍 **Auto-detect source language**, or pin a specific source language
 - ⚙️ **Simple settings popup** to configure source/target language and toggle features
 
+## Screenshots
+<img width="1061" height="1001" alt="2026-08-26_223119" src="https://github.com/user-attachments/assets/84a83198-3bdb-40ad-af1a-93132727e3b3" />
+
+
 ## How It Works
 
 Quick Translator uses Google Translate's public web endpoint (`translate.googleapis.com`) to translate text — no API key required.
